@@ -1,0 +1,14 @@
+# robots.txt for Good Shepherd Academy
+# Website: https://magenta-phoenix-2b3418.netlify.app/
+
+User-agent: *
+Allow: /
+Disallow: /images/
+Disallow: /css/
+Disallow: /js/
+
+# Sitemap location
+Sitemap: https://magenta-phoenix-2b3418.netlify.app/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 5
